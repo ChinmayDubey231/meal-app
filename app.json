@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Delicious Meals",
+    "slug": "delicious-meals",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#1E3D1A",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D5A27"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.deliciousmeals.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D5A27"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.deliciousmeals.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-font"]
+  }
+}
